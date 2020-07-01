@@ -1,18 +1,19 @@
 # How to run a DDD Koans Course in Intellij IDE
 
-1. Download and install even a community version of [Intellij](https://www.jetbrains.com/idea/download)
-2. Install [Edut Tools plugin](https://plugins.jetbrains.com/plugin/10081-edutools)
+1. Join course as a moderator on Stepik clicking into this link: https://stepik.org/invitation/f2f60aac064cef05c6c3b4e341f2f1170128d6e4/
+2. Download and install even a community version of [Intellij](https://www.jetbrains.com/idea/download)
+3. Install [Edut Tools plugin](https://plugins.jetbrains.com/plugin/10081-edutools)
 
 ![Edu Tools Plugin](https://github.com/VirtusLab/ddd-public-materials/blob/master/ddd-koans/images/edu-tools-plugin.png)
 
-3. From the menu choose **File->Learn and Teach->Start Stepik Course**
+4. From the menu choose **File->Learn and Teach->Start Stepik Course**
 
 ![Start Stepik Course](https://github.com/VirtusLab/ddd-public-materials/blob/master/ddd-koans/images/start-stepik-course.png)
 
-4. Provide this link: https://stepik.org/course/70311
-5. Click **OK**
-6. Click **Start** - it will load as a new IntelliJ Project
+5. Provide this link: https://stepik.org/course/70311 (ensure that you're signed-in to Stepik in Intellij with the same account used for moderation)
+6. Click **OK**
+7. Click **Start** - it will load as a new IntelliJ Project
 
 ![Start DDD Koans Course](https://github.com/VirtusLab/ddd-public-materials/blob/master/ddd-koans/images/start-ddd-koans-course.png)
 
-7. Enjoy the course and good luck
+8. Enjoy the course and good luck
